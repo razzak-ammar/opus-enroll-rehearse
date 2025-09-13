@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Your Website Title</title>
+  </head>
+  <body>
+    <!-- Your website content goes here -->
+    <h1>Welcome to My Website</h1>
+    <p>This is the content of my website.</p>
+
+    <script>
+      // Function to delay the execution of the JavaScript code
+      function delayLoad() {
+        // Replace the content of the body with an empty string
+        document.body.innerHTML = 'Loading...';
+
+        // After 3 seconds, restore the original content
+        setTimeout(function () {
+          window.location.replace('/shopping.html');
+        }, 5000); // 3000 milliseconds (3 seconds)
+      }
+
+      // Call the delayLoad function on page load
+      window.onload = delayLoad;
+    </script>
+  </body>
+</html>
